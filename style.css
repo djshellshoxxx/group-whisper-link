@@ -2,14 +2,14 @@
 
 :root {
   color-scheme: dark;
-  --bg: #04060b;
-  --panel: rgba(7, 13, 23, 0.9);
+  --bg: #0e1116;
+  --panel: #171b22;
   --field: #02040a;
-  --text: #d6f6ff;
-  --muted: #7f97ad;
-  --border: #14344a;
-  --cyan: #00f0ff;
-  --magenta: #ff2bd6;
+  --text: #e6e8ec;
+  --muted: #8a929e;
+  --border: #2a303a;
+  --cyan: #4fb6c4;
+  --magenta: #e8532a;
   --danger: #ff3b6b;
   --ok: #39ff88;
   --me: #062a38;
@@ -401,3 +401,6 @@ button:focus-visible { outline: 2px solid var(--magenta); outline-offset: -5px; 
 .small.warn { color: var(--magenta); }
 .steps { margin: 8px 0 8px 1.2rem; padding: 0; }
 .steps li { margin: 6px 0; }
+
+/* CDL neutral page background; product layout and signal colours are retained. */
+body { background-color: #0e1116; background-image: none; }

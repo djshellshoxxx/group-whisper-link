@@ -1,5 +1,11 @@
 # group-whisper-link
 
+<!-- CDL brand -->
+<a href="https://djshellshoxxx.github.io/circuitdriftlabs/"><img src="cdl-mark.svg" alt="Circuit Drift Labs" width="48" height="48"></a>
+
+[Circuit Drift Labs](https://djshellshoxxx.github.io/circuitdriftlabs/) · [All projects](https://djshellshoxxx.github.io/circuitdriftlabs/#projects) · [Branding guide](CDL_BRANDING.md)
+<!-- /CDL brand -->
+
 Temporary, end-to-end encrypted **group chat for up to 6 people**. It runs entirely in the browser and is hosted on GitHub Pages. There is no server, no account, and nothing is stored. A sibling of [whisper-link](https://github.com/djshellshoxxx/whisper-link) (the two-person version).
 
 > **Who can read what:** everyone in the group, **including the host**, can read every message. The host is a member like everyone else and holds every member's message key. "End-to-end encrypted" here means people *outside* the group (the network, GitHub, the services that carry your codes) cannot read the chat, and that no member, host included, can forge another member's messages. If you don't trust the host, don't join.
