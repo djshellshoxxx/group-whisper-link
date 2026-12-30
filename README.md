@@ -82,3 +82,5 @@ Wiki source pages are in [docs/wiki/](docs/wiki/Home.md): architecture rationale
 | `index.html` | Page structure and Content-Security-Policy |
 | `app.js` | WebRTC, group cryptography and UI logic |
 | `style.css` | Styling (dark cyber theme) |
+| `cdl-brand.css` | Circuit Drift Labs brand bar and colours |
+| `cdl-mark.svg` | Circuit Drift Labs logo used in this README |
