@@ -6,5 +6,5 @@ on GitHub Pages. No server, no account, nothing stored. The two-person version i
 - [Architecture and Design Rationale](Architecture-and-Design-Rationale.md)
 - [Codebase Map](Codebase-Map.md)
 
-Use the root README for how to run a group chat and for its limits (IP addresses are visible to other members,
+Use the root README for how to run a group chat and for its limits (the host can see every member's IP address,
 there is no relay, and group codes must be compared on a call or in person).
